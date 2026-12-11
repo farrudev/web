@@ -24,7 +24,7 @@
   }
 }
 
-:root[data-theme="dark] {
+:root[data-theme="dark"] {
   --bg:#2A0C12;
   --panel:rgba(70,20,28,.7);
   --ink:#FFE9E9;
