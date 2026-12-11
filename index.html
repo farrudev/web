@@ -1,54 +1,219 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>Farru | Portafolio</title><link rel="stylesheet" href="css/style.css">
+<meta charset="utf-8">
+<title>FARRU · Servidores de Minecraft y YAML</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-<header><div class="container navbar">
-<a class="brand" href="index.html"><span class="brand-dot"></span>Farru</a>
-<div class="nav-wrap"><nav><ul><span class="nav-indicator"></span>
-<li><a class="active" href="index.html">Inicio</a></li>
-<li><a href="trabajos.html">Trabajos</a></li>
-<li><a href="trayectoria.html">Trayectoria</a></li>
-<li><a href="contacto.html">Contacto</a></li>
-</ul></nav></div>
-<a class="header-contact" href="contacto.html">Contactar</a>
-</div></header>
+
+<div class="bg"><i></i><i></i><i></i></div>
+
+<div id="dot"></div>
+<div id="ring"></div>
+<div id="toast"></div>
+
+<input type="file" id="file" accept="image/*" hidden>
+
+<header>
+
+<button class="brand" data-go="inicio" aria-label="Ir al inicio">
+<span class="logo upl" id="logo" data-upl title="Añadir tu imagen">+</span>
+FARRU
+</button>
+
+<nav id="nav" aria-label="Menú principal">
+<span id="pill"></span>
+
+<button data-go="inicio">⌂ inicio</button>
+<button data-go="trabajos">▣ trabajos</button>
+<button data-go="trayectoria">◔ trayectoria</button>
+<button data-go="sobre-mi">☺ sobre mí</button>
+<button data-go="contacto" hidden>contacto</button>
+
+</nav>
+
+<button class="cta" data-go="contacto">CONTÁCTAME</button>
+
+</header>
 
 <main>
-<section class="container hero">
+
+<section id="inicio">
+
+<div class="hero">
+
 <div>
-<div class="eyebrow reveal"><span>●</span> Config · Management · Discord Dev</div>
-<h1 class="reveal delay-1">Hola, soy <span>Farru</span>.</h1>
-<p class="hero-copy reveal delay-2">Me especializo en configuración de plugins YAML, gestión de equipos, desarrollo de Discord Bots y administración de comunidades de Minecraft y Discord.</p>
-<div class="hero-actions reveal delay-3">
-<a class="btn btn-primary" href="trabajos.html">Ver trabajos</a>
-<a class="btn btn-ghost" href="trayectoria.html">Mi trayectoria</a>
+
+<h1>FARRU</h1>
+
+<p class="lead">
+Configuro servidores de Minecraft y archivos YAML,
+los administro y busco a los medias que los hacen crecer.
+</p>
+
+<button class="cta" data-go="trabajos">Ver mis trabajos</button>
+<button class="cta alt" data-go="contacto">Hablemos</button>
+
+<div class="panel code" style="margin-top:22px">
+
+<div class="top">
+<span class="d"></span>
+<span class="d"></span>
+<span class="d"></span>
+&nbsp;config.yml
 </div>
+
+<pre><span class="k">nombre:</span> <span class="s">Farru</span>
+<span class="k">rol:</span> [<span class="s">YAML</span>, <span class="s">Admin</span>, <span class="s">Media manager</span>]
+<span class="k">disponible:</span> <span class="n">true</span></pre>
+
 </div>
+
+</div>
+
+<div class="upl" data-upl id="heroimg" style="min-height:360px">
+＋ Añade tu imagen principal
+<br>
+(clic para elegirla)
+</div>
+
+</div>
+
 </section>
 
-<section class="section container">
-<div class="section-head reveal">
-<div><div class="section-label">Sobre mí</div><h2>Construyo y gestiono<br>comunidades digitales.</h2></div>
-<p class="section-sub">Combino gestión, configuración y desarrollo para crear experiencias estables, ordenadas y funcionales.</p>
-</div>
+
+<section id="trabajos">
+
+<h2>Trabajos</h2>
+
+<p class="lead">
+Servidores y proyectos. Clic en una imagen para cambiarla.
+</p>
+
+<div class="chips" id="chips" role="group" aria-label="Filtros"></div>
+
+<div class="grid" id="grid"></div>
+
 </section>
 
-<section class="section container">
-<div class="section-head reveal"><div><div class="section-label">Proyectos</div><h2>MIS TRABAJOS.</h2></div><a class="btn btn-ghost" href="trabajos.html">Ver todos</a></div>
-<div class="grid">
-<a class="card reveal" href="trabajos.html"><img class="project-icon" src="https://cdn.discordapp.com/attachments/1279228651912691814/1484969242930446516/91d2104d9468480e73dc5f274637cafa.png?ex=6a776960&is=6a7617e0&hm=86811c9f362eccd305f2cf1ec23b2fd06a97185803f01116e58ed670fdaf4f70&"><h3>Kenibox Network</h3><p>Comencé como soporte y ascendí a dueño. El servidor alcanzó un pico de 400 usuarios.</p><span class="tag">Antiguo</span></a>
-<a class="card reveal delay-1" href="trabajos.html"><img class="project-icon" src="https://cdn.discordapp.com/attachments/1279228651912691814/1535463228757512263/a731b424c4fe51be01644e67b7c443ba.png?ex=6a77db11&is=6a768991&hm=aee3e622f721cf23b0712ce2d8bd693a547e7946cfc97da3a3ff3fc44b52e5b1&"><h3>Suncraft Network</h3><p>Administrador de Suncraft, trabajando en la gestión de la comunidad y servidor.</p><span class="tag">Antiguo</span></a>
-<a class="card reveal delay-2" href="trabajos.html"><img class="project-icon" src="https://cdn.discordapp.com/attachments/1279228651912691814/1535463744006660156/IMG_6099.png?ex=6a77db8c&is=6a768a0c&hm=e61f43c247a46201ec07eb278e53de675bea23cb041dd455c712410072b2e92c&"><h3>AlmaMC</h3><p>Developer/config encargado de crear y configurar modalidades.</p><span class="tag">Antiguo</span></a>
-<a class="card reveal delay-3" href="trabajos.html"><img class="project-icon" src="https://cdn.discordapp.com/attachments/1279228651912691814/1535466307657535508/IMG_6102.png?ex=6a77ddef&is=6a768c6f&hm=d0c5a6212befbe224fab7ac517102175bab7ecda248deed31b19d912b2db5121&"><h3>KrakenMC Network</h3><p>Administrador/Manager de KrakenMC, trabaje muy poco como manager/admin </p><span class="tag">Antiguo</span></a>
-<a class="card reveal delay-4" href="trabajos.html"><img class="project-icon" src="https://cdn.discordapp.com/attachments/1279228651912691814/1535465543039979621/c69d07582a8670f1c52dfa26e9a81655.png?ex=6a77dd39&is=6a768bb9&hm=ea57f1e38b7a8fd33c5d6072be584e512535c77353ebbf00192a6bf363bd99e8&"><h3>Minesplash Network</h3><p>Administrador de Minesplash, trabajando como staff.</p><span class="tag">Actual</span></a>
-<a class="card reveal delay-5" href="trabajos.html"><img class="project-icon" src="https://cdn.discordapp.com/attachments/1279228651912691814/1535467382892527707/512_1_1.png?ex=6a77deef&is=6a768d6f&hm=c98a51540b85c20b47b545c5f9e765171a23b90a5f2d02a99d8b83a7daf82c6e&"><h3>BloodMC Network</h3><p>Dueño de BloodMC (Mi servidor), llego a tener 40 usuarios en su apertura pero tuve que cerrar por temas internos.</p><span class="tag">Antiguo</span></a>  
-</div>
+
+<section id="trayectoria">
+
+<h2>Trayectoria</h2>
+
+<p class="lead">
+Dónde he estado y qué hice en cada lugar.
+</p>
+
+<div class="tl" id="tl"></div>
+
 </section>
+
+
+<section id="sobre-mi">
+
+<h2>Sobre mí</h2>
+
+<div class="two">
+
+<div>
+
+<p class="lead">
+Soy Farru. Me especializo en la configuración de archivos YAML
+y de servidores de Minecraft. También los manejo y administro,
+y trabajo como media manager: busco a los medias de cada servidor
+para que lleguen más jugadores.
+</p>
+
+<p class="lead">
+Escribe aquí algo más personal: cuánto tiempo llevas
+y qué te gusta de este trabajo.
+</p>
+
+</div>
+
+<div class="panel code">
+
+<div class="top">
+<span class="d"></span>
+<span class="d"></span>
+<span class="d"></span>
+&nbsp;habilidades.yml
+</div>
+
+<pre><span class="k">yaml:</span> <span class="s">config, plugins, menús</span>
+<span class="k">servidores:</span> <span class="s">configuración y admin</span>
+<span class="k">media_manager:</span> <span class="s">busca y gestiona medias</span></pre>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="contacto">
+
+<h2>Contacto</h2>
+
+<p class="lead">
+Mis redes. Si quieres hablar de un proyecto, escríbeme por Discord.
+</p>
+
+<div class="contacts">
+
+<a class="ct panel" id="tt" target="_blank" rel="noopener" style="--c:#FE2C55;--g:#25F4EE">
+
+<span class="ico">
+
+<svg viewBox="0 0 24 24">
+<path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/>
+</svg>
+
+</span>
+
+<div>
+<b>TikTok</b>
+<span id="ttn"></span>
+</div>
+
+</a>
+
+
+<a class="ct panel" id="dc" target="_blank" rel="noopener" style="--c:#5865F2;--g:#5865F2">
+
+<span class="ico">
+
+<svg viewBox="0 0 24 24">
+<path d="M20.317 4.37a19.79 19.79 0 00-4.885-1.515.074.074 0 00-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 00-5.487 0 12.64 12.64 0 00-.617-1.25.077.077 0 00-.079-.037A19.74 19.74 0 003.677 4.37a.07.07 0 00-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 00.031.057 19.9 19.9 0 005.993 3.03.078.078 0 00.084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 00-.041-.106 13.1 13.1 0 01-1.872-.892.077.077 0 01-.008-.128c.126-.094.252-.192.373-.292a.074.074 0 01.077-.01c3.927 1.793 8.18 1.793 12.061 0a.074.074 0 01.078.01c.12.1.246.198.373.292a.077.077 0 01-.006.127 12.3 12.3 0 01-1.873.892.077.077 0 00-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 00.084.028 19.84 19.84 0 006.002-3.03.077.077 0 00.032-.054c.5-5.177-.838-9.674-3.549-13.66a.06.06 0 00-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.157 1.095 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+</svg>
+
+</span>
+
+<div>
+<b>Discord</b>
+<span id="dcn"></span>
+</div>
+
+</a>
+
+</div>
+
+</section>
+
 </main>
 
-<footer><div class="container footer-inner"><span>© 2026 Farru https://farrudev.github.io/web/</span><span>Config · Management · Discord Dev</span></div></footer>
-<script src="js/script.js"></script>
-</body></html>
+<footer>© FARRU</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
